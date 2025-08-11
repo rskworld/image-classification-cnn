@@ -21,7 +21,7 @@ A deep learning project for image classification using Convolutional Neural Netw
 
 ## Live Demo
 
-[View Live Demo](https://rskworld.in/project/image-classification-cnn/)
+[View Live Demo](https://rskworld.in/data-science/notebooks/image-classification-cnn/)
 
 ## Installation
 
@@ -168,3 +168,4 @@ If you find this project helpful, please consider giving it a ⭐️ on [GitHub]
   <p>Developed with ❤️ by <a href="https://rskworld.in">Molla Samser</a></p>
   <p>Need a custom machine learning solution? <a href="mailto:help@rskworld.in">Get in touch</a>!</p>
 </div>
+
